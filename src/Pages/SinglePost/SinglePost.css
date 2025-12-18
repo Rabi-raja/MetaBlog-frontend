@@ -1,0 +1,182 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.singlePost
+{
+    width: 50rem;
+/* height: 228rem; */
+gap: 2rem;
+padding: 48px 225px;
+
+}
+.Text
+{
+width: 50rem;
+height: 8rem;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 1rem;
+
+}
+.badge1 h3
+{
+
+width: 9rem;
+height: 2rem;
+background-color: #4B6BFB;
+color: white;
+padding-top: 6px;
+padding-right: 12px;
+padding-bottom: 6px;
+padding-left: 12px;
+border: 1px solid transparent;
+border-radius: 6px;
+
+}
+.impact1 h1{
+
+    width: 50rem;
+height: 5rem;
+font-weight: 600;
+font-size: 2.25rem;
+line-height: 2.5rem;
+
+color: #181A2A;
+
+}
+.shortInfo1 
+{
+width: 20rem;
+height: 17rem;
+display: flex;
+align-items: center;
+gap: 1.5rem;
+
+}
+.shortInfo1 img
+{
+    width: 1.75rem;
+height: 1.75rem;
+border: 1px solid transparent;
+border-radius: 1.75rem;
+
+}
+.shortInfo1 p
+{
+font-weight: 500;
+font-size: 1rem;
+
+line-height: 1.25rem;
+color: #696A75;
+
+
+}
+.traceyBlog img
+{
+    width: 50rem;
+height: 29rem;
+border: 1px solid transparent;
+border-radius: 0.75rem;
+margin: 1rem auto;
+
+}
+.traceyBlog p
+{
+width: 50rem;
+/* height: 20rem; */
+font-family: "Source Serif Pro", serif;
+font-weight: 400;
+font-size: 1.25rem;
+line-height: 2rem;
+color: #3B3C4A;
+margin: 1rem auto;
+
+
+}
+.traceyBlog h3{
+    width: 50rem;
+height: 1.75rem;
+
+font-weight: 600;
+font-style: bold;
+font-size: 1.5rem;
+
+line-height: 1.75rem;
+color: #181A2A;
+margin: 1rem auto;
+
+
+
+}
+.ImageP
+{
+    width: 54rem;
+height: 9rem;
+border-left-width: 4px;
+border-radius: 12px;
+padding: 2rem;
+background-color: #F6F6F7;
+border-left: 4px solid #E8E8EA;
+
+
+}
+.ImageP p{
+    font-family: "Source Serif Pro", serif;
+font-weight: 400;
+font-style: Italic;
+font-size: 1.5rem;
+line-height: 2rem;
+color: #181A2A;
+
+
+}
+.advertisementPost
+{
+width: 47rem;
+height: 8rem;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+border: 1px solid transparent;
+border-radius: 1.75rem;
+background-color: #E8E8EA;
+
+
+}
+.advertisementPost p
+{
+font-family: "Work Sans";
+font-weight: 400;
+font-size: 1rem;
+text-align: center;
+color: #696A75;
+
+
+
+}
+.advertisementPost h4
+{
+    font-family: "Work Sans";
+font-weight: 600;
+font-size: 1.25rem;
+text-align: center;
+color: #696A75;
+margin-left: 3rem;
+
+
+}
+
+@media screen and (max-width:768px)
+{
+
+}
+@media screen and (max-width:480px)
+{
+
+}
+

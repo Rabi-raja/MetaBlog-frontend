@@ -1,0 +1,166 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.Register
+{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+    height: 100vh;
+    background-image: url("../../assets/loginbackg.jpg");
+}
+.Register h1{
+    color: white;
+    padding: 1rem;
+    font-size: 4rem;
+    font-family: "Work Sans ";
+    margin: 1rem;
+}
+.RegisterForm
+{
+    width: 80%;
+    height: 80vh;
+    border: 1px solid white;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    
+     background-image: url("../../assets/loginbackg.jpg");
+      filter: brightness(80%); 
+}
+.RegisterForm img
+{
+    width: 50%;
+    height: 50vh;
+    object-fit: cover;
+    
+}
+.fields
+{
+    width: 50%;
+}
+.form-control .form_input
+{
+    width: 100%;
+   
+}
+.RegisterForm input
+{
+    width: 80%;
+    height: 6vh;
+    padding: 1rem;
+    font-size: 1.5rem;
+    border: 1px solid white;
+    border-radius: 1rem;
+    background-color: transparent;
+    color: white;
+     margin: 1rem 0;
+
+
+}
+label
+{
+    color: white;
+}
+
+
+
+.RegisterForm button
+{
+    background: linear-gradient(120deg, #f26563,#f26563, rgb(82, 82, 239));
+
+    border: 1px solid white;
+    font-size: 1.5rem;
+    color: white;
+    padding: 1rem;
+    width: 40%;
+    border-radius: 1rem;
+    margin:  1rem 7rem;
+    display: block;
+    cursor: pointer;
+    text-transform: uppercase;
+
+}
+.RegisterForm a:hover
+{
+    background-color: white;
+    color: black;
+    padding: 1rem;
+    
+}
+/* .LoginLink
+{
+    color: white;
+} */
+.loginLink a
+{
+    color: black;
+   margin: 1rem;
+    font-size: 1.5rem;
+}
+
+
+@media (max-width: 1045px)
+{
+.login h1
+{
+    font-size: 2rem;
+}
+}
+@media (max-width: 768px)
+{
+.login h1
+{
+    font-size: 2rem;
+    
+}
+.loginForm 
+{
+    height: 80vh;
+    margin: 1rem;
+    border: 3px solid white;
+    border-radius: 2rem
+}
+
+.loginForm input
+{
+    width: 80%;
+}
+
+}
+
+
+@media (max-width: 600px) 
+{
+    .login h1
+{
+    font-size: 1.75rem;
+    
+}
+.loginForm 
+{
+    width: 100%;
+    height: 80vh;
+    margin: auto;
+    padding: 1rem;
+    border: none;
+    filter: none;
+    
+}
+.loginForm input
+{
+    width: 100%;
+    font-size: 1.25rem;
+    height: 6vh;
+}
+.loginForm button
+{
+font-size: 1.25rem;
+}
+}

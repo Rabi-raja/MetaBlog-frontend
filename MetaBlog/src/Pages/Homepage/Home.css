@@ -1,0 +1,127 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.latestPosts {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.heading
+
+   
+{
+    max-width: 76rem;
+    width: 100%;
+height: 1.75rem;
+margin-top: 3rem;
+
+
+}
+.heading h1{
+
+font-weight: 700;
+font-style: Bold;
+font-size: 1.5rem;
+line-height: 1.75rem;
+color: #181A2A;
+
+
+}
+.advertisement
+{
+    width: 47rem;
+height: 6rem;
+display: flex;
+flex-direction: column;
+gap: 10px;
+border: 1px solid transparent ;
+border-radius: 0.75rem;
+background-color: #E8E8EA;
+margin: 9rem auto  1rem auto;
+text-align: center;
+padding: 0.5rem;
+padding-top: 0.5rem;
+
+}
+.eachBlog
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1250px;
+    width: 100%;
+    margin: 0 auto 0 auto;
+    /* margin-left: -2rem; */
+    padding: 1rem 1rem 0 1rem;
+}
+.view
+{
+width: 9rem;
+
+border: 1px solid #696A754D;
+border-radius: 6px;
+padding-top: 12px;
+padding-right: 20px;
+padding-bottom: 12px;
+padding-left: 20px;
+display: block;
+margin: 2rem auto;
+
+}
+@media screen and (max-width:768px)
+{
+.eachBlog
+{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+}
+@media screen and (max-width:768px)
+{
+    .advertisement {
+    width: 90%; 
+    max-width: 750px; 
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: 1px solid transparent;
+    border-radius: 0.75rem;
+    background-color: #E8E8EA;
+    margin: 2rem auto; 
+    text-align: center;
+    padding: 1rem;
+}
+
+}
+@media screen and (max-width:480px)
+{
+
+.eachBlog
+{
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    width: 90%;
+    margin: 0.5rem 0;
+    padding:0.5rem;
+}
+.advertisement
+{
+  
+   width: 90%;
+ 
+   margin: 1rem 0;
+   padding: 1rem;
+  
+   text-align: center;
+
+}
+}

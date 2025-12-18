@@ -1,0 +1,168 @@
+.banner
+{
+    max-width:  76rem;
+    width: 100%;
+height: auto;
+border: 1px solid transparent;
+border-radius: 1.5rem;
+position: relative;
+
+
+
+}
+.banText
+{
+width: 37rem;
+height: auto;
+position: absolute;
+top: 70%;
+left: 10%;
+gap: 1.5rem;
+border-radius: 12px;
+border:1px solid #E8E8EA;
+background-color: #FFFFFF;
+padding: 2.5rem;
+box-shadow: 0px 12px 24px -6px #181A2A1F;
+
+
+
+
+}
+.banImg
+{
+    max-width:  76rem;
+    width: 100%;
+height: auto;
+
+display: block;
+margin: auto;
+
+
+}
+.badge h3
+{
+ width: 8rem;
+height: 2rem;
+padding-top: 4px;
+padding-right: 10px;
+padding-bottom: 4px;
+padding-left: 10px;
+border-radius: 6px;
+background-color: #4B6BFB;
+color: #E8E8EA;
+
+
+
+}
+.impact h1
+{
+    max-width: 32rem;
+    width: 100%;
+height: 7.5rem;
+font-family: Work Sans;
+font-weight: 600;
+font-style: bold;
+font-size: 2rem;
+line-height: 40px;
+color: #181A2A;
+
+}
+.shortInfo
+{
+    width: 30rem;
+height: 2.5rem;
+display: flex;
+align-items: center;
+margin-top: 2rem;
+
+gap: 4rem;
+
+}
+.jason
+{
+    width: 2.5rem;
+height: 2.25rem;
+border: 1px solid transparent;
+border-radius: 1.75rem;
+
+}
+.shortInfo p
+{
+    width: 8rem;
+height: 1.5rem;
+font-family: Work Sans;
+font-weight: 500;
+font-style: normal;
+font-size: 1rem;
+line-height: 1.25rem;
+color: #97989F;
+
+
+
+}
+@media (max-width: 768px)
+ {
+  .banner
+  {
+    width: 100%;
+    height: auto;
+  }
+  .banImg img
+  {
+    height: auto;
+    width: 100%;
+  }
+  
+  .banText {
+    width: 100%;
+    position: static; 
+    left: 0; 
+    bottom: 0;       
+    transform: none;
+    margin: 1rem auto;
+    width: 100%;
+    height: auto;
+    padding: 1.5rem;
+  }
+  .impact h1 {
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    margin: 1rem auto;
+  }
+  .shortInfo {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    overflow: hidden;
+    margin: 0;
+  }
+}
+
+
+@media (max-width: 480px) {
+ .banImg img
+  {
+    height: auto;
+    width: auto;
+  }
+  
+    .banText {
+    
+    bottom: 0;    
+
+    transform: none;
+    margin: 1rem auto;
+    width: 90%;
+    height: auto;
+    padding: 1.5rem;
+  }
+  .impact h1 {
+    font-size: 1rem;
+    line-height: 1.75rem;
+    
+  }
+  .shortInfo {
+    flex-wrap: wrap;
+    gap: 1rem;
+    height: auto;
+  }
+}
